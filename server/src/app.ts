@@ -12,12 +12,20 @@ export const createApp = (): Express => {
   const app = express();
 
   app.use(helmet());
+  // app.use(
+  //   cors({
+  //     origin: env.CORS_ORIGIN === '*' ? true : env.CORS_ORIGIN.split(',').map((origin) => origin.trim()),
+  //     credentials: true,
+  //   }),
+  // );
   app.use(
-    cors({
-      origin: env.CORS_ORIGIN === '*' ? true : env.CORS_ORIGIN.split(',').map((origin) => origin.trim()),
-      credentials: true,
-    }),
-  );
+  cors({
+    origin: env.CORS_ORIGIN === '*'
+      ? true
+      : env.CORS_ORIGIN.split(',').map((origin) => origin.trim()),
+    credentials: true,
+  }),
+);
   app.use(compression());
   app.use(express.json({ limit: '1mb' }));
   app.use(morgan(isProduction ? 'combined' : 'dev'));
