@@ -13,7 +13,7 @@ export function AnnouncementBar() {
       <div className="mx-auto flex h-9 w-full max-w-7xl items-center justify-between gap-4 px-4 text-xs sm:px-6 lg:px-8">
         <p className="flex min-w-0 items-center gap-1.5 font-medium">
           <TruckIcon className="h-4 w-4 shrink-0" />
-          <span className="truncate">Free shipping over $49 · New deals added daily</span>
+          <span className="truncate">Free shipping over ₹49 · New deals added daily</span>
         </p>
 
         <div className="hidden items-center gap-5 sm:flex">
@@ -33,7 +33,7 @@ export function AnnouncementBar() {
           className="hidden items-center gap-1.5 rounded-full bg-white/10 px-2.5 py-1 font-medium text-white/90 transition hover:bg-white/20 focus:outline-none focus-visible:ring-2 focus-visible:ring-white/60 sm:inline-flex"
         >
           <GlobeIcon className="h-3.5 w-3.5" />
-          USD / EN
+          INR / EN
         </button>
       </div>
     </div>

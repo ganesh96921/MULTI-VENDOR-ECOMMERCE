@@ -40,7 +40,7 @@ export const promoCards: PromoCard[] = [
   {
     id: 'promo-free-shipping',
     label: 'Limited time',
-    title: 'Free shipping on orders over $49',
+    title: 'Free shipping on orders over ₹49',
     ctaLabel: 'Shop now',
     ctaHref: '/shop',
     imagePrompt:
@@ -49,7 +49,7 @@ export const promoCards: PromoCard[] = [
   {
     id: 'promo-bestsellers',
     label: 'Top rated',
-    title: 'Bestsellers under $30',
+    title: 'Bestsellers under ₹30',
     ctaLabel: 'Discover deals',
     ctaHref: '/shop?sort=rating',
     imagePrompt:

@@ -1,6 +1,7 @@
 import { useMemo, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { getCategoryBySlug } from '@/storefront/data';
+import { formatCurrency } from '@/lib/format';
 import { DEFAULT_PAGE_SIZE, priceBounds, queryProducts } from '@/storefront/lib/catalog';
 import { useLiveCatalog } from '@/storefront/lib/liveCatalog';
 import { countActiveFilters, useShopQuery } from '@/storefront/hooks/useShopQuery';
@@ -84,7 +85,7 @@ export function ShopPage({ categorySlug }: ShopPageProps) {
               hideCategory={Boolean(categorySlug)}
             />
             <p className="mt-3 px-1 text-xs text-slate-400">
-              Prices range from {bounds.min} to {bounds.max} USD.
+              Prices range from {formatCurrency(bounds.min)} to {formatCurrency(bounds.max)}.
             </p>
           </div>
         </aside>
