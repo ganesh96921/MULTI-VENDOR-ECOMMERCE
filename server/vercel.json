@@ -1,0 +1,3 @@
+git add vercel.json
+git commit -m "Add vercel.json for multi-service deployment"
+git push origin main
