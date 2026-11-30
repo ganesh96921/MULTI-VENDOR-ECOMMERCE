@@ -7,6 +7,13 @@ const app = createApp();
 
 const server = app.listen(env.PORT, () => {
   logger.info(`API ready at http://localhost:${env.PORT}/api/v1 (${env.NODE_ENV})`);
+  logger.info(`Server running on http://localhost:${env.PORT}`);
+  logger.info(`Health: http://localhost:${env.PORT}/health`);
+});
+
+server.on('error', (error: NodeJS.ErrnoException) => {
+  logger.error(`Server startup error: ${error.message}`);
+  process.exit(1);
 });
 
 const shutdown = (signal: NodeJS.Signals): void => {
